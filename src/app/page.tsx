@@ -215,7 +215,7 @@ export default function Home() {
         <div className="flex flex-col md:flex-row justify-between items-center w-full px-8 max-w-7xl mx-auto relative z-10 space-y-8 md:space-y-0 text-center md:text-left">
           <div className="space-y-4">
             <div className="text-3xl font-black tracking-tighter text-primary">
-              VitalityCost
+              L7 Pro
             </div>
             <p className="font-sans text-sm font-medium tracking-tight text-neutral-400 max-w-xs">
               © 2024 Editorial Vitality. Precision Pulse Engineering. Partnering for a sustainable future.

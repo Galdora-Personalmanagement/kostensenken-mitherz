@@ -121,7 +121,7 @@ export default function Anfrage() {
         <div className="absolute inset-0 bg-primary/5 opacity-30 mix-blend-overlay"></div>
         <div className="flex flex-col md:flex-row justify-between items-center w-full px-8 max-w-7xl mx-auto relative z-10 space-y-6 md:space-y-0">
           <div className="text-2xl font-black tracking-tighter text-primary">
-            VitalityCost
+            L7 Pro
           </div>
           <div className="flex items-center space-x-8">
             <Link className="text-[0.65rem] font-bold uppercase tracking-widest text-neutral-500 hover:text-primary transition-colors" href="#">Privacy</Link>
